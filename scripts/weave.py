@@ -168,7 +168,7 @@ def header(sans, sans_bold):
         y = i * band
         side = "e" if i % 2 else "l"
         body.append(
-            f'<g class="r {side}" style="animation-delay:{i * beat:.3f}s">{rect(y * C, band * C, INDIGO)}{rect(y * C, band * C, "url(#p)")}'
+            f'<g class="r {side}" style="animation-delay:{i * beat:.3f}s">{rect(y * C, band * C + (1.5 if i < passes - 1 else 0), INDIGO)}{rect(y * C, band * C, "url(#p)")}'
             f'<g {THREAD}>{cloth.threads(rows=range(y, y + band))}</g>{rect(y * C, band * C, "url(#t)")}</g>')
     total = passes * beat
     # Rings of the medallions light up in turn once the cloth is done.
@@ -210,7 +210,7 @@ def header(sans, sans_bold):
         f".g{{transform:translateX(-300px);animation:g 7s {total:g}s ease-in-out infinite}}@keyframes g{{45%,100%{{transform:translateX(1500px)}}}}"
         ".c{animation:c 45s linear infinite}@keyframes c{to{transform:translateX(-1200px)}}")
     clip = f'<clipPath id="k"><path d="M0 0h1200v{h}H0z"/></clipPath>'
-    svg("header", top + h, "Adam Bentahar. I build AI and data systems whose answers you can check. Open to a six-month internship from February 2027.",
+    svg("loom", top + h, "Adam Bentahar. I build AI and data systems whose answers you can check. Open to a six-month internship from February 2027.",
         clip + loom + "".join(body), style)
 
 
