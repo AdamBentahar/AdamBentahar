@@ -14,7 +14,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFont
 
-OUT = Path(__file__).resolve().parents[1] / "assets"
+OUT = Path(__file__).resolve().parents[1] / "carpet"
 FONTS = Path(sys.argv[1])
 INDIGO, NIGHT, TEAL, PLUM, BRICK = "#26346f", "#1a2350", "#125250", "#4a2050", "#8c2c1c"
 WOOL, MADDER, SAFFRON, SKY, WARP, WOOD = "#f6eedd", "#e0523a", "#efb23a", "#8fb0ec", "#a89c86", "#6b4426"
